@@ -1,7 +1,7 @@
-From 5334c863918f3be4683d216512809b43395a37b5 Mon Sep 17 00:00:00 2001
+From 5334c863918f3be4683d216512809b43395a37b5 Mon Dec 07 16:03:07 2026
 From: wusel <wusel+src@uu.org>
-Date: Sat, 4 Feb 2023 02:25:42 +0100
-Subject: [PATCH] Hide email address
+Date: Mon, 07 Dec 2026 16:03:07 +0100
+Subject: [PATCH] Hide email address 2026
 
 ---
  .../files/lib/gluon/status-page/view/status-page.html           | 2 +-
@@ -16,7 +16,7 @@ index cc121fe5..f404f3fe 100644
  					<dt><%:Node name%></dt><dd><%| nodeinfo.hostname %></dd>
  					<% if nodeinfo.owner and nodeinfo.owner.contact then -%>
 -						<dt><%:Contact%></dt><dd><%| nodeinfo.owner.contact %></dd>
-+ 						<dt><%:Contact%></dt><dd> <a href="mailto:<%| nodeinfo.node_id %>@<%| nodeinfo.system.site_code %>.nospam.4830.org">email</a> <!-- <%| nodeinfo.owner.contact:gsub('%-%-', '&mdash;'):gsub('@', '%%') %> --></dd>
++ 						<dt><%:Contact%></dt><dd><a href="mailto:<%| nodeinfo.owner.contact %>"><%| nodeinfo.node_id %>@<%| nodeinfo.system.site_code %>.nospam.4830.org</a></dd>
  					<%- end %>
  					<% if nodeinfo.location then -%>
  						<dt><%:Location%></dt>
